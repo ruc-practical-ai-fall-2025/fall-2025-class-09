@@ -41,6 +41,7 @@
 
 					* Explaining and Harnessing Adversarial Examples (Goodfellow *et al.*, 2014)
 					* Towards Compositional Adversarial Robustness: Generalizing Adversarial Training to Composite Semantic Performance (Hsiung *et al.*, 2023)
+					* How Deep Learning Sees the World: A Survey on Adversarial Attacks & Defenses (Costa *et al.*, 2024)
 
 					----
 
@@ -87,6 +88,18 @@
 
 					----
 
+					## Whitebox vs. Blackbox
+					---
+					<img src="./images/wb_vs_bb.png" style="display: block; margin: 0 auto; " alt="drawing" width="900"/>
+
+					----
+
+					## Terms Summary
+					---
+					<img src="./images/terms.png" style="display: block; margin: 0 auto; " alt="drawing" width="900"/>
+
+					----
+
 					## Types of Attacks
 					---
 
@@ -121,6 +134,18 @@
 
 					----
 
+					## Adversarial Examples
+					---
+					<img src="./images/adversarial_examples.png" style="display: block; margin: 0 auto; " alt="drawing" width="700"/>
+
+					----
+
+					## Types of Norms
+					---
+					<img src="./images/norms.png" style="display: block; margin: 0 auto; " alt="drawing" width="700"/>
+
+					----
+
 					## Defenses
 					---
 
@@ -138,6 +163,10 @@
 
 					--
 
+					<img src="./images/defensive_distillation.png" style="display: block; margin: 0 auto; " alt="drawing" width="700"/>
+
+					--
+
 					* Gradient Masking
 						- Gradient can be removed from the model interface trivially
 						- Makes it harder for the adversary to solve the optimization problem since the label function (and therefore the manifold learned by the adversary) will not be smooth
@@ -152,6 +181,28 @@
 					* These examples transfer to the source model
 					* Unfortunately for the defender, adversarial training and defensive distillation both fall victim to combination attacks that employ model stealing as the opening move
 					* Transferability of adversarial attacks implies adversary can always steal a more vulnerable model and "practice" attacks on it
+
+					----
+
+					## Additional Defenses
+					---
+
+					* Detector: detect the presence of adversarial examples and raise an alert
+					* Purification: remove adversarial noise or resynthesize a pure image from a clean distribution
+
+					----
+
+					## Detector
+					---
+
+					<img src="./images/detector.png" style="display: block; margin: 0 auto; " alt="drawing" width="700"/>
+
+					----
+
+					## Purification
+					---
+
+					<img src="./images/purification.png" style="display: block; margin: 0 auto; " alt="drawing" width="700"/>
 
 					----
 
